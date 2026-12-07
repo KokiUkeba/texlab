@@ -49,10 +49,6 @@ TexLab をビルドし直すことでこの問題を解決します。
 - **Python 3**
 - **Rust**（[rustup](https://rustup.rs/) でインストール）：TexLab のビルドに使います
 
-### 手順
-
-以下はすべてこのリポジトリのフォルダ（例：`C:\Users\<ユーザー名>\Desktop\texlab`）で実行します。
-
 #### 1. 補完に入っているか確認する
 
 ```shell
